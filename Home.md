@@ -1,1 +1,5 @@
-Welcome to the Gympl-21 wiki!
+Poznámky/návody
+
+Obsah najdeš vpravo
+
+-------------------------------------------------------->
