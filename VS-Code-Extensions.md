@@ -1,6 +1,6 @@
 # Doplňky do VS Code
 
-## # Live server
+## Live server
 Live server usnadní testování html/css/js kódu (automaticky refreshuje stránku po uložení
 
 ### Instalace
@@ -8,7 +8,7 @@ Live server usnadní testování html/css/js kódu (automaticky refreshuje strá
 ![image](https://user-images.githubusercontent.com/84028625/224447552-b819947f-ce2b-46ab-ab1f-585c9b1c70b3.png)
 
 
-## # Prettier
+## Prettier
 
 Prettier automaticky formátuje text
 
