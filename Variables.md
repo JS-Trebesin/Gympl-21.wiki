@@ -7,13 +7,18 @@ V Javascriptu se používá tzv. camelCase - když má proměnná dvě slova, pr
 Nikdy nepoužívat diakritiku v názvech proměnných
 
 
-## Tři způsoby vytváření proměnných
+## Tři způsoby vytváření (definování) proměnných
 
 
 ### let
-lze později přepsat
 
 ![image](https://user-images.githubusercontent.com/84028625/224450891-800e3d9b-c7f4-4742-9c0b-c21163fe8693.png)
+
+lze později přepsat
+- při přepisování proměnné už nepoužíváme slovíčko let (to používáme pouze při prvotním definování proměnné)
+
+![image](https://user-images.githubusercontent.com/84028625/225433383-16aaff7a-6b92-4155-bc6a-48550a7a88f6.png)
+
 
 
 ### const
