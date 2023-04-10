@@ -24,7 +24,9 @@ Po zavolání funkce se provede kód, tzn. do konzole se vypíše
 ![image](https://user-images.githubusercontent.com/84028625/230991136-03d4f76c-15a3-46e4-8a2d-18d08605f3cc.png)
 
 
-Funkce se spouští až při jejím zavolání, dokud funcki nezvolám, je kód uvnitř funkce neaktivní
+
+
+_Funkce se spouští až při jejím zavolání, dokud funcki nezavolám, je kód uvnitř funkce **neaktivní**_
 
 
 
