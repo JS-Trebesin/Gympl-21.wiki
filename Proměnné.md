@@ -107,6 +107,9 @@ Pokud mám číslo, tedy integer nebo float (desetinné číslo), mohu pomocí +
 
 Stejným způsobem mohu použít další matematické operace: - (odčítání), * (násobení), / (dělení) nebo například ** (na x-tou) 
 
+
+**Modulo**
+
 % tzn. modulo, dá nám zbytek dvou čísel po dělení
 
 4%2 bude 0. (4/2 = 2 a zbytek 0)
