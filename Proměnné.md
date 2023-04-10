@@ -1,4 +1,4 @@
-# Proměnné v Javascriptu
+# Proměnné (variables) v Javascriptu
 
 Proměnné se snažíme nazývat co nejvíce popisně - její název co nejlépe popisoval, jakou hodnotu obsahuje
 
