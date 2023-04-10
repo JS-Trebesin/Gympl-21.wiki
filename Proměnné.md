@@ -71,3 +71,46 @@ funguje podobně jako let
 ### object 
 (bude probíráno v pozdější látce)
 
+
+## Práce s proměnnými
+
+Na základě toho, o jaký typ proměnné se jedná s nimi mohu rozdílně pracovat.
+
+### Spojování proměnných
+
+Pokud máme string (text), mohu proměnné spojovat (concatenate) pomocí znaménka +
+
+![image](https://user-images.githubusercontent.com/84028625/230992583-6a0509ca-b7b5-4864-b8ff-239c27ae099e.png)
+
+Vypíše:
+
+![image](https://user-images.githubusercontent.com/84028625/230992678-36ac6373-7d3c-4f5e-9f09-15bda443e38a.png)
+
+
+Text mohu spojovat i s dalším textem a tím do něj přidat například mezery a čárky, nebo jakýkoliv další text.
+
+![image](https://user-images.githubusercontent.com/84028625/230992499-ed2e0dff-d04b-473d-923f-d2751bb6b209.png)
+
+![image](https://user-images.githubusercontent.com/84028625/230992518-4817fa5c-1931-4ebf-b4b5-b7b00d8a17f1.png)
+
+
+### Matematické operace
+
+Pokud mám číslo, tedy integer nebo float (desetinné číslo), mohu pomocí + provádět sčítání.
+
+![image](https://user-images.githubusercontent.com/84028625/230992919-0e51efb7-5bd2-4248-a2e0-04811c055110.png)
+
+
+![image](https://user-images.githubusercontent.com/84028625/230992953-1a9f87b7-8740-4b4c-9047-4164bf677aca.png)
+
+
+
+Stejným způsobem mohu použít další matematické operace: - (odčítání), * (násobení), / (dělení) nebo například ** (na x-tou) 
+
+% tzn. modulo, dá nám zbytek dvou čísel po dělení
+
+4%2 bude 0. (4/2 = 2 a zbytek 0)
+
+7%2 bude 1. (7/2 = 3 a zbytek 1)
+
+(modulo pracuje s celými čísly, takže např. 3%2 je také 1)
