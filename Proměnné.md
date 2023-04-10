@@ -97,15 +97,13 @@ Text mohu spojovat i s dalším textem a tím do něj přidat například mezery
 ### Matematické operace
 
 Pokud mám číslo, tedy integer nebo float (desetinné číslo), mohu pomocí + provádět sčítání.
+Stejným způsobem mohu použít další matematické operace: - (odčítání), * (násobení), / (dělení) nebo například ** (na x-tou) 
 
 ![image](https://user-images.githubusercontent.com/84028625/230992919-0e51efb7-5bd2-4248-a2e0-04811c055110.png)
 
 
 ![image](https://user-images.githubusercontent.com/84028625/230992953-1a9f87b7-8740-4b4c-9047-4164bf677aca.png)
 
-
-
-Stejným způsobem mohu použít další matematické operace: - (odčítání), * (násobení), / (dělení) nebo například ** (na x-tou) 
 
 
 **Modulo**
