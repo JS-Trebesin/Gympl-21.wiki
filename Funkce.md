@@ -9,18 +9,19 @@ Do funkcí mohu psát jakýkoliv kód, takže například podmínky, cykly. atd.
 
 Funkci vytvoříme pomocí slovíčka funcation, poté zvolíme její název, pak použijeme kulaté závorky (funkce může, ale nemusí přijímat tzv. parametry) a poté složené závorky, které ohraničují blok kódu dané funkce
 
-![image](https://user-images.githubusercontent.com/84028625/230983631-8e0d4b23-3c6c-4fd9-82d6-435c5fea12db.png)
+![image](https://user-images.githubusercontent.com/84028625/230990922-f5341ba5-c7c2-4bbe-9a86-70afefa5d3f0.png)
+
 
 ### Zavolání funkce
 
 Funkci mohu zavolat (spustit) tím, že napíšu její název a zadám parametr (ne každá funkce má parametr, pokud jej nemá, musím stejně napsat prázdné závorky)
 
-![image](https://user-images.githubusercontent.com/84028625/230983962-a8c5e729-5126-4771-bed8-00bca568ff03.png)
+![image](https://user-images.githubusercontent.com/84028625/230991071-27f3d019-3cfc-4d03-808e-66c31ef84593.png)
 
 
 Po zavolání funkce se provede kód, tzn. do konzole se vypíše 
 
-![image](https://user-images.githubusercontent.com/84028625/230984233-a48eb23f-572c-4a0d-9da4-03dbd6c306ce.png)
+![image](https://user-images.githubusercontent.com/84028625/230991136-03d4f76c-15a3-46e4-8a2d-18d08605f3cc.png)
 
 
 Funkce se spouští až při jejím zavolání, dokud funcki nezvolám, je kód uvnitř funkce neaktivní
