@@ -12,19 +12,25 @@ Nikdy nepoužívat diakritiku v názvech proměnných
 
 ### let
 
-![image](https://user-images.githubusercontent.com/84028625/224450891-800e3d9b-c7f4-4742-9c0b-c21163fe8693.png)
+```js
+let pozdrav = "ahoj"
+```
+
 
 lze později přepsat
-- při přepisování proměnné už nepoužíváme slovíčko let (to používáme pouze při prvotním definování proměnné)
+```js
+pozdrav = "čau"
+```
 
-![image](https://user-images.githubusercontent.com/84028625/225433383-16aaff7a-6b92-4155-bc6a-48550a7a88f6.png)
 
 
 
 ### const
 nelze přepsat
 
-![image](https://user-images.githubusercontent.com/84028625/224450905-27308daf-686a-4817-a905-8e12825345f6.png)
+```js
+const pozdrav = "ahoj"
+```
 
 
 ### var 
@@ -32,7 +38,9 @@ zastaralé, ale je dobré znát, může se objevit při googlení v cizím kódu
 
 funguje podobně jako let
 
-![image](https://user-images.githubusercontent.com/84028625/224450934-eb0b73e8-9589-4e2a-86d8-3b67d7f4a7cd.png)
+```js
+var pozdrav = "ahoj"
+```
 
 
 
@@ -41,31 +49,41 @@ funguje podobně jako let
 ### string
 (text) psán vždy v uvozovkách
 
-![image](https://user-images.githubusercontent.com/84028625/224451007-eed47305-0e4d-4620-a8dc-49d5115a605c.png)
+```js
+let jmeno = "Jarmila"
+```
 
 
 ### int 
 (celé číslo) psáno bez uvozovek
 
-![image](https://user-images.githubusercontent.com/84028625/224451022-85ee06c8-f5fc-49a3-86a9-17ada25efff1.png)
+```js
+let cislo = 42
+```
 
 
 ### float / double
 (desetinné číslo)
 
-![image](https://user-images.githubusercontent.com/84028625/224451113-33f3aa92-54c0-4609-b753-c1fe06a627aa.png)
+```js
+let pozdrav = 12.5
+```
 
 ### boolean
 (true nebo false)
 
-![image](https://user-images.githubusercontent.com/84028625/224451292-702ec144-9e2a-46cc-8414-d98041d04982.png)
+```js
+let znalosti = false
+```
 
 
 
 ### array 
 (seznam) psát do hranatých závorek, hodnoty oddělené čárkou
 
-![image](https://user-images.githubusercontent.com/84028625/224451419-8a94c5fa-ccc0-47a6-8bcf-d58cc2ce44c3.png)
+```js
+let studenti = ["Kvído", "Hvězdoslava", "Kazimír", "Jarmila"]
+```
 
 
 ### object 
@@ -80,18 +98,25 @@ Na základě toho, o jaký typ proměnné se jedná s nimi mohu rozdílně praco
 
 Pokud máme string (text), mohu proměnné spojovat (concatenate) pomocí znaménka +
 
-![image](https://user-images.githubusercontent.com/84028625/230992583-6a0509ca-b7b5-4864-b8ff-239c27ae099e.png)
+```js
+let jmeno = "James"
+let prijmeni = "Bond"
+
+console.log(prijmeni + jmeno + prijmeni)
+```
 
 Vypíše:
 
-![image](https://user-images.githubusercontent.com/84028625/230992678-36ac6373-7d3c-4f5e-9f09-15bda443e38a.png)
+``BondJamesBond``
 
 
 Text mohu spojovat i s dalším textem a tím do něj přidat například mezery a čárky, nebo jakýkoliv další text.
 
-![image](https://user-images.githubusercontent.com/84028625/230992499-ed2e0dff-d04b-473d-923f-d2751bb6b209.png)
+```js
+console.log(prijmeni + ", " + jmeno + " " + prijmeni)
+```
 
-![image](https://user-images.githubusercontent.com/84028625/230992518-4817fa5c-1931-4ebf-b4b5-b7b00d8a17f1.png)
+``Bond, James Bond``
 
 
 ### Matematické operace
@@ -99,10 +124,15 @@ Text mohu spojovat i s dalším textem a tím do něj přidat například mezery
 Pokud mám číslo, tedy integer nebo float (desetinné číslo), mohu pomocí + provádět sčítání.
 Stejným způsobem mohu použít další matematické operace: - (odčítání), * (násobení), / (dělení) nebo ** (na x-tou)
 
-![image](https://user-images.githubusercontent.com/84028625/230992919-0e51efb7-5bd2-4248-a2e0-04811c055110.png)
+```js
+let a= 3
+let b= 5
+
+console.log(a + b)
+```
 
 
-![image](https://user-images.githubusercontent.com/84028625/230992953-1a9f87b7-8740-4b4c-9047-4164bf677aca.png)
+``5``
 
 
 
@@ -110,8 +140,18 @@ Stejným způsobem mohu použít další matematické operace: - (odčítání),
 
 % tzn. modulo, dá nám zbytek dvou čísel po dělení
 
-4%2 bude 0. (4/2 = 2 a zbytek 0)
+`4%2` bude `0`. (4/2 = 2 a zbytek 0)
 
-7%2 bude 1. (7/2 = 3 a zbytek 1)
+`7%2` bude `1`. (7/2 = 3 a zbytek 1)
 
 (modulo pracuje s celými čísly, takže např. 3%2 je také 1)
+
+Modulo se častokrát používá pro zjišťování sudých čísel
+
+```js
+if (cislo%2 === 0) {
+   // co se stane když je cislo sudé
+}
+```
+
+ale funguje i pro zjišťování dělitelnosti dalších čísel `9%3` je `0`, `5%4` je `1` atd.
