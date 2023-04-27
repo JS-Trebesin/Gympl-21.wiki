@@ -59,14 +59,7 @@ function scitani(a,b) {
 
 Hodnoty, se kterými bude dané funkce konkrétně pracovat poté dosadím, když funkci zavolám. 
 
-Například
-````js 
-scitani(2,3) 
-````
-vypíše výsledek 
-```` 
-5
-````
+Například `scitani(2,3)` vypíše výsledek `5`
 
 
 
