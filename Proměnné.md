@@ -127,14 +127,15 @@ Pokud mám číslo, tedy integer nebo float (desetinné číslo), mohu pomocí +
 Stejným způsobem mohu použít další matematické operace: - (odčítání), * (násobení), / (dělení) nebo ** (na x-tou)
 
 ```js
-let a= 3
-let b= 5
+let a = 3
+let b = 5
 
 console.log(a + b)
 ```
 
 
 ``5``
+
 
 
 
