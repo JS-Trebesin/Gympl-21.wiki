@@ -103,11 +103,8 @@ do {
 ```
 
 
-Příklad:
-
-
-Získáváme číslo přes prompt a chceme, aby jej uživatel zadával do té doby, dokud nezadá číslo 42.
-Přes do while můžeme zapsat cyklus jednodušeji než přes klasické while - snáze se řeší případ, pokud zadá správné číslo na první pokus
+Nappříklad - uživatel bude přes prompt opakovaně hádat číslo, dokud nezadá správné, v tomto případě 42 
+Přes do while můžeme zapsat cyklus jednodušeji, než přes klasické while - snáze se řeší případ, pokud zadá správné číslo na první pokus.
 
 ```js
 let cislo = 0;
