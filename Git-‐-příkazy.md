@@ -13,7 +13,7 @@
   </tr>
   <tr>
     <td><strong>git config --global user.email "email@trebesin.cz”</strong></td>
-    <td>Nastavení emailové adresy.</td>
+    <td>Nastavení emailové adresy</td>
   </tr>
 </table>
 
