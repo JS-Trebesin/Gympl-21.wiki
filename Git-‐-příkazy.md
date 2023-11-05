@@ -106,7 +106,7 @@
 <table>
   <tr>
     <td><strong>git remote add &lt;název&gt; &lt;URL&gt;</strong></td>
-    <td>Přidá nový vzdálený repozitář a pojmenuje jej - v 99% případů používáme pro název slovo <strong>origin</strong> </td>
+    <td>Přidá nový vzdálený repozitář a pojmenuje jej (v 99% případů používáme pro název slovo <strong>origin</strong>)</td>
   </tr>
   <tr>
     <td><strong>git remote -v</strong></td>
@@ -114,15 +114,15 @@
   </tr>
   <tr>
     <td><strong>git push &lt;vzdálený_repo&gt; &lt;větev&gt;</strong></td>
-    <td>Pošle změny do vzdáleného repozitáře - v 99% git push origin &lt;větev&gt;</td>
+    <td>Pošle změny do vzdáleného repozitáře</td>
   </tr>
   <tr>
     <td><strong>git fetch &lt;vzdálený_repo&gt;</strong></td>
-    <td>Stáhne změny ze vzdáleného repozitáře - v 99% git fetch origin &lt;větev&gt;</td>
+    <td>Stáhne změny ze vzdáleného repozitáře </td>
   </tr>
   <tr>
     <td><strong>git pull &lt;vzdálený_repo&gt; &lt;větev&gt;</strong></td>
-    <td>Stáhne a sloučí změny ze vzdáleného repozitáře - pull je kombinace git fetch + git merge - v 99% git pull origin &lt;větev&gt;</td>
+    <td>Stáhne a sloučí změny ze vzdáleného repozitáře -> pull je kombinace git fetch + git merge</td>
   </tr>
 </table>
 
