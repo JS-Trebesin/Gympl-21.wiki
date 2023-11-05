@@ -1,4 +1,4 @@
-# Git - příkazy 🔀😺
+# Git - příkazy
 
 ### Instalace a nastavení ⚙️🔧
 
