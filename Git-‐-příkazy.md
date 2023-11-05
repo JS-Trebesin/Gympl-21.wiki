@@ -122,7 +122,7 @@
   </tr>
   <tr>
     <td><strong>git pull &lt;vzdálený_repo&gt; &lt;větev&gt;</strong></td>
-    <td>Stáhne a sloučí změny ze vzdáleného repozitáře - pull je kombinace fetch + merge - v 99% git pull origin &lt;větev&gt;</td>
+    <td>Stáhne a sloučí změny ze vzdáleného repozitáře - pull je kombinace git fetch + git merge - v 99% git pull origin &lt;větev&gt;</td>
   </tr>
 </table>
 
