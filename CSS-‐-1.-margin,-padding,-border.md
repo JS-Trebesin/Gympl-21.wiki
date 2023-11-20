@@ -11,7 +11,7 @@ Když nastavíme prvku margin, bude stydlivý, začne si od ostatních držet od
 Margin můžeme nastavit pro každou stranu zvlášť:
 
 ```css
-.nahodny_prvek {
+.ukazka {
     margin-top: 10px;
     margin-right: 10px;
     margin-bottom: 10px;
@@ -22,7 +22,7 @@ Margin můžeme nastavit pro každou stranu zvlášť:
 nebo najednou
 
 ```css
-.nahodny_prvek {
+.ukazka {
     margin: 10px;
     /* 10 px pro margin všemi směry */
 }
@@ -31,7 +31,7 @@ nebo najednou
 popř. pokud máme rozdílné hodnoty tak můžeme nastavit:
 
 ```css
-.nahodny_prvek {
+.ukazka {
     margin: 10px 15px 20px 25px;
     /* v pořadí top right bottom left - aneb od shora po směru hodin. ručiček*/
 }
@@ -40,7 +40,7 @@ popř. pokud máme rozdílné hodnoty tak můžeme nastavit:
 nebo se často používají dvě hodnoty
 
 ```css
-.nahodny_prvek {
+.ukazka {
     margin: 10px 20px;
     /* 10px pro top a bottom, 20px pro right a left*/
 }
@@ -53,7 +53,7 @@ Padding je vycpávka, vnitřní prostor mezi obsahem a borderem.
 Pro padding platí stejné, co pro margin, také padding můžeme nastavit pro každou stranu zvlášť.
 
 ```css
-.nahodny_prvek {
+.ukazka {
     padding: 10px;
     /* 10 px pro padding všemi směry */
 }
@@ -62,7 +62,7 @@ Pro padding platí stejné, co pro margin, také padding můžeme nastavit pro k
 popř. pokud máme rozdílné hodnoty tak můžeme nastavit:
 
 ```css
-.nahodny_prvek {
+.ukazka {
     padding: 10px 15px 20px 25px;
     /* v pořadí top right bottom left - aneb od shora po směru hodin. ručiček*/
 }
@@ -71,7 +71,7 @@ popř. pokud máme rozdílné hodnoty tak můžeme nastavit:
 nebo se často používají dvě hodnoty
 
 ```css
-.nahodny_prvek {
+.ukazka {
     padding: 10px 20px;
     /* 10px pro top a bottom, 20px pro right a left*/
 }
@@ -89,7 +89,7 @@ Nejdůležitější hodnoty borderu jsou:
 Tyto hodnoty můžeme napsat zvlášť
 
 ```css
-.nahodny_prvek {
+.ukazka {
     border-width: 2px;
     border-style: solid;
     border-color: black;
@@ -99,7 +99,7 @@ Tyto hodnoty můžeme napsat zvlášť
 nebo zkráceně
 
 ```css
-.nahodny_prvek {
+.ukazka {
     border: 2px solid black;
 }
 ```
@@ -109,7 +109,7 @@ nebo zkráceně
 Pokud mám u prvku nastavenou šířku, např. 200px, border 5px a padding 20px, celková šířka prvku bude 200+5+20 = 225. 
 
 ```css
-.nahodny_prvek {
+.ukazka {
     width: 200px;
     border: 5px solid black;
     padding: 20px;
@@ -120,7 +120,7 @@ Pokud mám u prvku nastavenou šířku, např. 200px, border 5px a padding 20px,
 Border-box nám usnadňuje práci. Nastaví prvek tak, aby se jeho celková šířka řídila hodnotou nastavenou u `width`, tedy 200px, a to bude jeho celková šířka včetně paddingu a borderu.
 
 ```css
-.nahodny_prvek {
+.ukazka {
     box-sizing: border-box;
     width: 200px;
     border: 5px solid black;
