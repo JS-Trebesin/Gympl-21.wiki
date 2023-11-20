@@ -1,4 +1,4 @@
-# Margin, padding, border... border-box
+# margin, padding, border... border-box
 
 ![image](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/745e6236-fb72-4df3-900a-b164c5393420)
 
