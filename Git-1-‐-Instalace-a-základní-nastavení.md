@@ -1,4 +1,4 @@
-# Instalace Git a základní nastavení
+# Instalace Git
 
 ## 1. Stáhněte Git 
 - odkaz [zde](https://git-scm.com/download/win) - stahujte verzi 64-bit Git for Windows Setup
@@ -48,7 +48,7 @@ Pokud pracuji s existujícím repozitářem, nejprve chci naklonovat tento repoz
 - máme vytvořený repozitář a mohu jej upravovat, změny uložit pomocí příkazu `git commit -am "informace o změnách"` 
 - a poslat na Github pomocí `git push origin main`
 
-## 5b. Nemám existující Githbu repozitář
+## 5b. Nemám existující Github repozitář
 
 - v terminálu navigujeme do složky, kam chci vytvořit repozitář
 - použijeme příkaz `git init`
@@ -73,4 +73,4 @@ Pokud jsme něco upravili na Githubu přes web nebo jsme pushnuli změnu na jin�
 - ulož změny `git commit -am "informace o změnách"` 
 - pošli na Github `git push origin main`
 
-*Pokud vytvoříme nový soubor je potřeba nejprve použít `git add název_souboru` nebo `git add .`(tečka znamená vše)*
+*Pokud vytvoříme nový soubor je potřeba nejprve použít `git add název_souboru` nebo `git add .` (tečka znamená vše)*
