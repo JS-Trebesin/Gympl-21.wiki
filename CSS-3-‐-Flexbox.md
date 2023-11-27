@@ -52,6 +52,14 @@ CSS vlastnost `flex-direction` zarovná prvky buď vedle sebe (row) nebo pod seb
 
 Defaultní nastavení je `flex-direction: row;` tzn. pokud `flex-direction` explicitně nenastavíme, prvky se seřadí do řady. Pokud chceme prvky pod sebou, nastavíme `flex-direction: column;`
 
+```css
+flex-direction: row;
+/* seřadí prvky vedle sebe */
+
+flex-direction: column;
+/* seřadí prvky pod sebe */
+```
+
 ### justify-content
 
 `justify-content` řadí prvky na hlavní ose.
@@ -100,14 +108,12 @@ _Výsledek_
 
 ![image](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/e0949808-136e-451e-9ccb-9a8e76d0040d)
 
-
 ## Další zdroje
-
 
 Flex má další možná pokročilá nastavení, co vše můžete pomocí flexu nastavit zjistíte například na:
 
-- [W3 schools](https://www.w3schools.com/css/css3_flexbox.asp)
+-   [W3 schools](https://www.w3schools.com/css/css3_flexbox.asp)
 
-- [Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS/flex)
+-   [Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS/flex)
 
-- nebo vám o tom rád poví chatGPT
+-   nebo vám o tom rád poví chatGPT
