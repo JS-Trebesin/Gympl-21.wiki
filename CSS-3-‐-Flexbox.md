@@ -116,4 +116,6 @@ Flex má další možná pokročilá nastavení, co vše můžete pomocí flexu 
 
 -   [Mozilla](https://developer.mozilla.org/en-US/docs/Web/CSS/flex)
 
+-   popř. česky na stránce Vzhůru dolů [tady](https://www.vzhurudolu.cz/prirucka/css-flex) a [tady](https://www.vzhurudolu.cz/prirucka/css-flexbox)
+
 -   nebo vám o tom rád poví chatGPT
