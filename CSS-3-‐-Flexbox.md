@@ -56,7 +56,7 @@ Defaultní nastavení je `flex-direction: row;` tzn. pokud `flex-direction` expl
 
 `justify-content` řadí prvky na hlavní ose.
 
-Tzn. pokud máme `row;` `justify-content` nastavuje chování na ose x (horizontálně), pokud jsme nastavili direction `column`, `justify-content` nastavuje chování na ose y (vertikálně)
+Tzn. pokud máme `row` `justify-content` nastavuje chování na ose x (horizontálně), pokud jsme nastavili direction `column`, `justify-content` nastavuje chování na ose y (vertikálně)
 
 Možná nastavení pro `justify-content`:
 
