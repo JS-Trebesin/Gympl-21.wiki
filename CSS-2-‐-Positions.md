@@ -98,4 +98,4 @@ Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její p�
 
 ## Demo
 
-Na [této stránce](https://js-trebesin.github.io/visualize-code/positions/positions.html) si můžete vyzkoušet chování divů v případě nastavení position static, relative a absolute.
+Na [této stránce](https://js-trebesin.github.io/visualize-code/positions/positions.html) si můžete vyzkoušet chování divů v případě nastavení position static, relative a absolute
