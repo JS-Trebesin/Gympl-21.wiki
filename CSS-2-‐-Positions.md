@@ -33,7 +33,7 @@ Position static je základní (defaultní) nastavení všech prvků v CSS. Pokud
 /*  prvek bude 30px od shora a 50px zleva od své původní pozice */
 ```
 
-<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/ed3faa60-10b5-4a7b-89c3-390b6c5fe1a7" alt="drawing" style="width:100px;"/>
+<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/ed3faa60-10b5-4a7b-89c3-390b6c5fe1a7" alt="drawing" style="width:400px;"/>
 
 
 
