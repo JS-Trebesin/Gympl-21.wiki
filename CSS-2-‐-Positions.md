@@ -64,7 +64,7 @@ Tzn. nadřazenému prvku (parentu) musíme nastavit `position: relative`, která
 
 Pokud by měl parent `position: static` (což má defaultně), `top` a `left` u `.jednicka` by se počítalo od celého `body`.
 
-<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/18e4de71-e340-4d51-a1e3-7b02a66bac58" alt="drawing" width="500"/>
+<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8b3b81e7-4fe3-4182-81da-01a983167eb6" alt="drawing" width="500"/>
 
 Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její původní místo.
 
@@ -80,7 +80,7 @@ Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její p�
 }
 ```
 
-<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8ca77a52-f871-4425-9212-209902ae2b80" alt="drawing" width="500"/>
+<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/18e4de71-e340-4d51-a1e3-7b02a66bac58" alt="drawing" width="500"/>
 
 ## sticky
 
