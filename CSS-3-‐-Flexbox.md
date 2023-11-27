@@ -14,7 +14,7 @@ Pokud chceme prvky zarovnat pomocí flexu v CSS nastavíme hodnotu `display: fle
 
 _Příklad_
 
--   máme tři divy, které chceme uspořádat.
+-   máme tři divy, které chceme uspořádat
 
 ![image](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/6c26443c-0039-449a-a473-12c0f104a190)
 
