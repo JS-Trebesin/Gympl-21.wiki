@@ -68,7 +68,7 @@ Pokud by měl parent `position: static` (což má defaultně), `top` a `left` u 
 
 Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její původní místo.
 
-### fixed
+## fixed
 
 `position: fixed` fixně "přilepí" prvek k dokumentu a prvek se nepohne, ani pokud dokumentem scrollujeme. Nastavení směru (top, right, bottom, left) u fixed vždy platí ve vztahu k celému body.
 
@@ -82,9 +82,20 @@ Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její p�
 
 ![fixed](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8ca77a52-f871-4425-9212-209902ae2b80)
 
-### sticky
+## sticky
 
 `position: sticky` se chová jako `relative` do té doby, dokud nescrollujeme níže a poté se "přichytí" ke stránce a začne se chovat jako `fixed`.
 
+```css
+.jednicka {
+    position: sticky;
+    top: 30px;
+    left: 50px;
+}
+```
 
 ![sticky](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/9f2d0643-03b9-4214-850a-f9d278f6fddb)
+
+## Demo
+
+Na [této stránce](https://js-trebesin.github.io/visualize-code/positions/positions.html) si můžete vyzkoušet chování divů v případě nastavení position static, relative a absolute.
