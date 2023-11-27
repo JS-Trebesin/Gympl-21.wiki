@@ -33,7 +33,9 @@ Position static je základní (defaultní) nastavení všech prvků v CSS. Pokud
 /*  prvek bude 30px od shora a 50px zleva od své původní pozice */
 ```
 
-![image](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/ed3faa60-10b5-4a7b-89c3-390b6c5fe1a7)
+<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/ed3faa60-10b5-4a7b-89c3-390b6c5fe1a7" alt="drawing" style="width:400px;"/>
+
+
 
 Pomocí `position: relative` říkáme, jak daleko bude prvek relativně od své původní pozice (na obrázku výše označeno bíle)
 
@@ -64,7 +66,8 @@ Tzn. nadřazenému prvku (parentu) musíme nastavit `position: relative`, která
 
 Pokud by měl parent `position: static` (což má defaultně), `top` a `left` u `.jednicka` by se počítalo od celého `body`.
 
-![image](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8b3b81e7-4fe3-4182-81da-01a983167eb6)
+
+<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8b3b81e7-4fe3-4182-81da-01a983167eb6" alt="drawing" style="width:400px;"/>
 
 Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její původní místo.
 
@@ -80,7 +83,8 @@ Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její p�
 }
 ```
 
-<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8ca77a52-f871-4425-9212-209902ae2b80" alt="drawing" style="width:500px;"/>
+
+<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8ca77a52-f871-4425-9212-209902ae2b80" alt="drawing" style="width:400px;"/>
 
 ## sticky
 
@@ -94,7 +98,8 @@ Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její p�
 }
 ```
 
-![sticky](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/9f2d0643-03b9-4214-850a-f9d278f6fddb)
+
+<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/9f2d0643-03b9-4214-850a-f9d278f6fddb" alt="drawing" style="width:400px;"/>
 
 ## Demo
 
