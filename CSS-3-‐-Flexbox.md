@@ -97,7 +97,7 @@ Možná nastavení pro `align-items`:
 Pomocí `justify-content` a `align-items` můžeme snadno zarovnat prvek/prvky na střed
 
 ```css
-.kontejner_jehoz_prvky_chci_zarovnat {
+.kontejner-jehoz-prvky-chci-zarovnat {
     display: flex;
     justify-content: center;
     align-items: center;
