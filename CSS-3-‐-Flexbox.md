@@ -10,7 +10,7 @@ Flex umožňuje ovládat rozložení prvků na jedné ose - prvky se seřadí bu
 
 Pokud chceme prvky zarovnat pomocí flexu v CSS nastavíme hodnotu `display: flex;`
 
-**! Důležité: flex nastavujeme nadřazenému kontejneru, který obsahuje prvky, které chceme zarovnat**
+**! Důležité: flex nastavujeme nadřazenému kontejneru, který obsahuje prvky, které chceme zarovnat !**
 
 _Příklad_
 
