@@ -80,7 +80,7 @@ Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její p�
 }
 ```
 
-<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8ca77a52-f871-4425-9212-209902ae2b80" alt="drawing" style="width:600px;"/>
+<img src="https://github.com/JS-Trebesin/Gympl-21/assets/84028625/8ca77a52-f871-4425-9212-209902ae2b80" alt="drawing" style="width:500px;"/>
 
 ## sticky
 
