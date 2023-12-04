@@ -1,6 +1,6 @@
 # Display
 
-Display nastavuje, jakým způsobem se bude prvek zobrazovat na stránce. Základní typy display jsou:
+Vlastno `display` určuje, jak se prvek zobrazí na webové stránce. Základní typy display jsou:
 
 - block
 - inline
@@ -12,11 +12,11 @@ Každý prvek v HTML má defautlně nastavenou hodnotu display, toto nastavení 
 ## Block
 
 
-Prkvy, které mají nastavnou s `display: block;` jsou samostatně na řádku. Block zajistí "odentrování" ostatních okolních prvků.
+Prkvy, které mají nastavnou s `display: block;` zabírají samostatný řádek. Block způsobuje, že se okolní prvky zobrazí na nových řádcích.
 
 ![image](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/79a014c5-4a40-42a5-8a80-14789b6a3f26)
 
-Mezi prvky, které jsou defautlně block patří:
+Mezi prvky, které jsou výchozím nastavení block patří:
 
 - `<p>`
 - nadpisy
@@ -27,12 +27,12 @@ Mezi prvky, které jsou defautlně block patří:
 
 ## Inline
 
-Prvky s `display: inline;` jsou v řadě vedle sebe.
+Prvky s `display: inline;` se zobrazují vedle sebe na stejném řádku.
 
 ![image](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/01502d06-fd12-4138-b79e-5114c5201e81)
 
 
-Mezi prvky, které jsou defautlně block patří:
+Mezi prvky, které jsou ve výchozím nastavení inline patří:
 
 - `<img>`
 - `<span>`
@@ -42,7 +42,7 @@ Mezi prvky, které jsou defautlně block patří:
 
 Problém s inline je, že prvky neakceptují, pokud jim nastavíme `width` nebo `height`. Nelze u nich měnit výšku a šířku, nemůže tak vytvořit například tvary.
 
-Proto máme další nastavnní, `display: inline-block;`, které umožní nastavovat prvkům width a height a zároveň zachování chování inline v tom smyslu, že prvky zůstanou na stejném řádku.
+Jako řešení existuje `display: inline-block;` - prvky s tímto nastavením zůstavají na stejném řádku ale umožňují nastavení width a height.
 
 
 ![image](https://github.com/JS-Trebesin/Gympl-21/assets/84028625/b30085eb-de59-41eb-a379-6d01f7b300c2)
