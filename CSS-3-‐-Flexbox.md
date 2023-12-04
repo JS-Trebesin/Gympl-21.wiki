@@ -1,6 +1,6 @@
 # Flexbox
 
-Flexbox nám umožňuje snažší uspořádání prvků na stránce.
+Flexbox usnadňuje uspořádání prvků na webové stránce.
 
 Flex umožňuje ovládat rozložení prvků na jedné ose - prvky se seřadí buď vertikálně (ve sloupci - column) nebo horizontálně (v řadě, row).
 
@@ -8,9 +8,9 @@ Flex umožňuje ovládat rozložení prvků na jedné ose - prvky se seřadí bu
 
 ### display: flex
 
-Pokud chceme prvky zarovnat pomocí flexu v CSS nastavíme hodnotu `display: flex;`
+Pokud chceme prvky zarovnat pomocí flexu v CSS nastavíme hodnotu `display: flex`
 
-**! Důležité: flex nastavujeme nadřazenému kontejneru, který obsahuje prvky, které chceme zarovnat !**
+**! Důležité: Vlastnost 'flex' nastavujeme nadřazenému kontejneru, ve kterém jsou prvky, které chceme uspořádat !**
 
 _Příklad_
 
@@ -32,7 +32,7 @@ HTML
 
 CSS
 
--   V CSS nastavíme `display: flex;` jejich nadřazenému prvku, jejich parentu
+-   V CSS nastavíme `display: flex` jejich nadřazenému prvku, jejich parentu
 
 ```css
 .parent {
@@ -48,9 +48,9 @@ Výsledek
 
 ### flex-direction
 
-CSS vlastnost `flex-direction` zarovná prvky buď vedle sebe (row) nebo pod sebe (column).
+Vlastnost `flex-direction` určuje, zda budou prvky umístěny vedle sebe (row) nebo pod sebou (column)
 
-Defaultní nastavení je `flex-direction: row;` tzn. pokud `flex-direction` explicitně nenastavíme, prvky se seřadí do řady. Pokud chceme prvky pod sebou, nastavíme `flex-direction: column;`
+Defaultní nastavení je `flex-direction: row` tzn. pokud `flex-direction` explicitně nenastavíme, prvky se seřadí do řady. Pokud chceme prvky pod sebou, nastavíme `flex-direction: column`
 
 ```css
 flex-direction: row;
