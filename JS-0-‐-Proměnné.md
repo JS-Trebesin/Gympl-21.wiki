@@ -81,7 +81,7 @@ let znalosti = true
 
 
 ### array 
-(seznam) psát do hranatých závorek, hodnoty oddělené čárkou
+array (seznam) psát do hranatých závorek, hodnoty oddělené čárkou
 
 ```js
 let studenti = ["Kvído", "Hvězdoslava", "Kazimír", "Jarmila"]
@@ -101,7 +101,7 @@ console.log(studenti[1]);
 
 
 ### object 
-// Tato sekce bude probírána v pozdější látce, ale zde je jednoduchý příklad:
+tato sekce bude probírána v pozdější látce, ale zde je jednoduchý příklad:
 
 ```js
 let kocka = {
