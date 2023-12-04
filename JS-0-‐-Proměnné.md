@@ -1,6 +1,6 @@
 # Proměnné (variables) v Javascriptu
 
-Proměnné se snažíme nazývat co nejvíce popisně - její název co nejlépe popisoval, jakou hodnotu obsahuje
+Je důležité pojmenovávat proměnné popisně, aby název jasně ukazoval, co proměnná obsahuje
 
 V Javascriptu se používá tzv. camelCase - když má proměnná dvě slova, první píšeme malým písmenkem, každé další velkým: prikladTakovePromenne
 
@@ -89,14 +89,29 @@ let studenti = ["Kvído", "Hvězdoslava", "Kazimír", "Jarmila"]
 
 - každá položka v arrayi má svůj index (své číslo) a jelikož počítač počítá od 0, tak Kvído má index 0, Hvězdoslava 1 atd.
 
-- když chci vypsat hodnotu druhé položky, mohu napsat `console.log(studenti[1])`, což vypíše `Hvězdoslava`
+- když chci zjistit hodnotu určité položky na seznamu, používáme syntax `array[index]`
+
+```js
+let studenti = ["Kvído", "Hvězdoslava", "Kazimír", "Jarmila"];
+console.log(studenti[1]); 
+// Vypíše 'Hvězdoslava', která je na indexu 1 v arrayi 'studenti'
+```
 
 - pokud chci vytvořit kopii arraye, mohu použít následující syntax `kopieStudentů =  [... studenti]`
 
 
 ### object 
-(bude probíráno v pozdější látce)
+// Tato sekce bude probírána v pozdější látce, ale zde je jednoduchý příklad:
 
+```js
+let kocka = {
+  jmeno: "Simba",
+  barva: "černá",
+  vek: 3
+};
+console.log(kocka.barva); 
+// Vypíše 'černá'
+```
 
 ## Práce s proměnnými
 
@@ -104,7 +119,7 @@ Na základě toho, o jaký typ proměnné se jedná s nimi mohu rozdílně praco
 
 ### Spojování proměnných
 
-Pokud máme string (text), mohu proměnné spojovat (concatenate) pomocí znaménka +
+String (text) můžeme spojovat (concatenate) pomocí znaménka +
 
 ```js
 let jmeno = "James"
@@ -115,7 +130,7 @@ console.log(prijmeni + jmeno + prijmeni)
 ```
 
 
-Text mohu spojovat i s dalším textem a tím do něj přidat například mezery a čárky, nebo jakýkoliv další text.
+Text mohu spojovat i s dalším textem a tím do něj přidat mezery a čárky, popřípadě jakýkoliv další text.
 
 ```js
 console.log(prijmeni + ", " + jmeno + " " + prijmeni)
@@ -128,15 +143,14 @@ console.log(prijmeni + ", " + jmeno + " " + prijmeni)
 
 ### Matematické operace
 
-Pokud mám číslo, tedy integer nebo float (desetinné číslo), mohu pomocí + provádět sčítání.
-Stejným způsobem mohu použít další matematické operace: - (odčítání), * (násobení), / (dělení) nebo ** (na x-tou)
+Pro sčítání číselných hodnot, jako jsou celá čísla (integer) a desetinná čísla (float), používáme '+'. Stejně tak můžeme použít '-', '*', '/' a '**' pro odčítání, násobení, dělení a mocnění.
 
 ```js
 let a = 3
 let b = 5
 
 console.log(a + b)
-// vypíše 5
+// vypíše 8
 ```
 
 
