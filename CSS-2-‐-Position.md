@@ -1,6 +1,6 @@
 # Position
 
-`position` je CSS vlastnost, která nám umožňuje hýbat prvky na stránce.
+Vlastnost `position` v CSS umožňuje měnit umístění prvků na stránce.
 
 V CSS můžeme nastavit tyto pozice:
 
@@ -12,7 +12,7 @@ V CSS můžeme nastavit tyto pozice:
 
 ## static
 
-Position static je základní (defaultní) nastavení všech prvků v CSS. Pokud má prvek `position: static` znamená to, že s ním nemůžeme hýbat
+Position static je výchozí (defaultní) nastavení všech prvků v CSS. Prvek s `position: static` zůstává na svém původním místě a nelze jeho pozici měnit
 
 ## relative
 
@@ -39,7 +39,7 @@ Pomocí `position: relative` říkáme, jak daleko bude prvek relativně od své
 
 ## absolute
 
-`position: absolute` se ze všech pozic používá nejčastěji. Absolute "vytrhne" prvek z dokumentu a způsobí, že ostatní prvky okolo něj jej začnou ignorovat. Opět můžeme nastavit hodnoty:
+Asi nejčastěji používaná `position: absolute` umožňuje umístit prvek nezávisle na jeho původní pozici. Absolute "vytrhne" prvek z dokumentu a způsobí, že ostatní prvky okolo něj jej začnou ignorovat. Opět můžeme nastavit hodnoty:
 
 -   top
 -   bottom
@@ -60,7 +60,7 @@ Pomocí `position: relative` říkáme, jak daleko bude prvek relativně od své
 
 Pomocí `position: absolute` říkáme, kde se bude nacházet v poměru ke svému nejbližšímu nadřazenému prvku s `position` jinou, než je `static`.
 
-Tzn. nadřazenému prvku (parentu) musíme nastavit `position: relative`, která bez dalšího nastavení směru sama o sobě nezpůsobí další změnu, ale umožní, že v našem případě prvek s classou `.jednicka` bude 30px zhora a 50px zleva od svého parenta.
+Tzn. aby `position: absolute` fungovala správně, je potřeba nastavit nadřazený prvek (parent) na `position: relative` - relative bez dalšího nastavení směru sama o sobě nezpůsobí změnu, ale umožní prvku s classou `.jednicka` upravit umístění 30px zhora a 50px zleva od svého parenta.
 
 Pokud by měl parent `position: static` (což má defaultně), `top` a `left` u `.jednicka` by se počítalo od celého `body`.
 
@@ -70,7 +70,7 @@ Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její p�
 
 ## fixed
 
-`position: fixed` fixně "přilepí" prvek k dokumentu a prvek se nepohne, ani pokud dokumentem scrollujeme. Nastavení směru (top, right, bottom, left) u fixed vždy platí ve vztahu k celému body.
+`position: fixed` "přibije" prvek k dokumentu a udržuje jej na stejném místo v dokumentu, i když jím scrollujeme. Nastavení směru (top, right, bottom, left) u fixed vždy platí ve vztahu k celému body.
 
 ```css
 .jednicka {
@@ -84,7 +84,7 @@ Ostatní prvky začali jedničku ignorovat a dvojka se tedy posunula na její p�
 
 ## sticky
 
-`position: sticky` se chová jako `relative` do té doby, dokud nescrollujeme níže a poté se "přichytí" ke stránce a začne se chovat jako `fixed`.
+`position: sticky` se chová jako `relative` do té doby, dokud na stránce nescrollujeme níže. Pokud dojde ke scrollování, prvek "přilepí" k hornímu okraji stránky a začne se chovat jako `fixed`.
 
 ```css
 .jednicka {
