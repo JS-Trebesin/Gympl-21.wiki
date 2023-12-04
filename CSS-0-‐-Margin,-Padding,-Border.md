@@ -5,9 +5,9 @@
 
 ## Margin
 
-Margin je prostor mezi prvek a dalším(i) prvek(y). Jak daleko jsou od sebe, jaký je mezi nimi odstup.
+Margin je prostor mezi jedním prvkem a dalším prveky. Jak daleko jsou od sebe, jaký je mezi nimi odstup.
 
-Když nastavíme prvku margin, bude stydlivý, začne si od ostatních držet odstup.
+Když nastavíme prvku margin, ten se začne chovat stydlivě a bude si održovat odstup od ostatních.
 
 Margin můžeme nastavit pro každou stranu zvlášť:
 
@@ -49,7 +49,7 @@ nebo se často používají dvě hodnoty
 
 ## Padding
 
-Padding je vycpávka, vnitřní prostor mezi obsahem a borderem.
+Padding je vycpávka, představuje vnitřní prostor mezi obsahem prvku a jeho borderem (okrajem).
 
 Pro padding platí stejné, co pro margin, také padding můžeme nastavit pro každou stranu zvlášť.
 
@@ -107,7 +107,7 @@ nebo zkráceně
 
 ## Border-box
 
-Pokud mám u prvku nastavenou šířku, např. 200px, border 5px a padding 20px, celková šířka prvku bude 200+5+20 = 225. 
+Představme si prvek, který má šířku 200px, border 5px a padding 20px. Jeho celková šířka pak bude 200 + 5 + 20 = 225px.
 
 ```css
 .ukazka {
