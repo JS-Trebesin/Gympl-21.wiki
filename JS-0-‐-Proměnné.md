@@ -106,11 +106,11 @@ console.log(studenti[1]);
 ```js
 let kocka = {
   jmeno: "Simba",
-  barva: "černá",
-  vek: 3
+  barva: "žlutohnědá",
+  vek: 8
 };
 console.log(kocka.barva); 
-// Vypíše 'černá'
+// Vypíše 'žlutohnědá'
 ```
 
 ## Práce s proměnnými
