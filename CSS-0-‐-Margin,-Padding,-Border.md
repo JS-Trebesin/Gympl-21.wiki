@@ -102,6 +102,8 @@ nebo zkráceně
 ```css
 .ukazka {
     border: 2px solid black;
+/* Okraj: šířka 2px, plnou čárou a černý */
+
 }
 ```
 
@@ -130,7 +132,7 @@ Border-box nám usnadňuje práci. Nastaví prvek tak, aby se jeho celková ší
 }
 ```
 
-To samé platí pro výšku. Toto nám usnadní práci, pokud na šířce prvku závisí postavení ostatních prvků na mé stránce. Pokud se v budoucnu rozhodnu změnit border nebo padding, nerozhodí mi to rozvržení mé webové stránky. Z toho důvodu se velmi často nastavuje `box-sizing: border-box` pro všechny prvky na stránce (* znamená nastav to pro vše).
+To samé platí pro výšku. Toto nám usnadní práci, pokud na šířce prvku závisí postavení ostatních prvků na mé stránce. Nebo když se v budoucnu rozhodnu změnit border či padding, nerozhodí to rozvržení webové stránky. Celkově tedy usnadňuje práci s rozložením prvků a zabraňuje nečekaným změnám v rozměrech. Z toho důvodu se velmi často nastavuje `box-sizing: border-box` pro všechny prvky na stránce (* znamená nastav to pro vše).
 
 ```css
 * {
